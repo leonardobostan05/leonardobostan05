@@ -11,10 +11,9 @@ Ich bin auf der Suche nach einem Praktikum ab Sommer 2026.
 ## Interessen
 - Künstliche Intelligenz
 - Softwareentwicklung
-- FinTech
 
 ## Kontakt
-LinkedIn: [www.linkedin.com/in/leonardo-bostan-4b04a8288]
+LinkedIn: [https://www.linkedin.com/in/leonardo-bostan/]
 <!--
 **leonardobostan05/leonardobostan05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
