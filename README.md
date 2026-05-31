@@ -7,7 +7,7 @@ Ich bin auf der Suche nach einem Praktikum ab Sommer 2026.
 - Java (OOP, Datenstrukturen, Algorithmen)
 - Python Grundlagen
 - SQL
-- -JavaScript
+- JavaScript
 - HTML
 - CSS
 
