@@ -5,11 +5,7 @@ Ich bin auf der Suche nach einem Praktikum ab Sommer 2026.
 
 ## Was ich gerade lerne
 - Java (OOP, Datenstrukturen, Algorithmen)
-- Python Grundlagen
 - SQL
-- JavaScript
-- HTML
-- CSS
 
 ## Interessen
 - Künstliche Intelligenz
