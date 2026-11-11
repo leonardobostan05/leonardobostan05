@@ -8,6 +8,8 @@ Ich studiere Wirtschaftsinformatik & KI an der Universität Trier.
 - SQL
 - Python
 - JavaFX
+- PHP
+- JavaScript
 
 ## Interessen
 - Künstliche Intelligenz
